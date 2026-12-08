@@ -1,1 +1,1 @@
-https://github.com/trazqw/posmotri-v-okno-ad
+https://github.com/l8Ytsh1t/posmotri-v-okno-ad
